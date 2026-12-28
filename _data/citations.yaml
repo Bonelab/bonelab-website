@@ -1,8 +1,33 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1093/jbmr/zjag167
+  title: Bone phenotype by HR-pQCT relates to risk of skeletal complications after
+    spinal fusion surgery
+  authors:
+  - Alexander S Dash
+  - Madeleine Wood
+  - Anna Jepson
+  - Han Jo Kim
+  - Matthew E Cunningham
+  - Francis Lovecchio
+  - Kyle W Morse
+  - John A Carrino
+  - Steven K Boyd
+  - Danielle E Whittier
+  - Annabel R Bugbird
+  - Richard S Bockman
+  - Donald J McMahon
+  - Jeri W Nieves
+  - Emily M Stein
+  publisher: Journal of Bone and Mineral Research
+  date: '2026-11-18'
+  link: https://doi.org/hctp3t
+  orcid: 0000-0002-2930-5997
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1093/jbmr/zjag158
-  title: Opportunistic Osteoporosis Screening Using CT-Derived Volumetric Bone Mineral
-    Density Reference Curves
+  title: Opportunistic osteoporosis screening using CT-derived volumetric bone mineral
+    density reference curves
   authors:
   - Bryn E Matheson
   - Matthias Walle
@@ -4001,132 +4026,66 @@
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1038/s41598-022-27350-0
-  title: Automatic segmentation of trabecular and cortical compartments in HR-pQCT
-    images using an embedding-predicting U-Net and morphological post-processing
-  authors:
-  - Nathan J. Neeteson
-  - Bryce A. Besler
-  - Danielle E. Whittier
-  - Steven K. Boyd
-  publisher: Scientific Reports
-  date: '2023-01-05'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/gt64fz
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1007/s00198-022-06652-z
-  title: 'C-reactive protein predicts endocortical expansion but not fracture in older
-    men: the prospective STRAMBO study'
-  authors:
-  - Dylan Girard
-  - Philippe P. Wagner
-  - Danielle E. Whittier
-  - Steven K. Boyd
-  - Roland Chapurlat
-  - Pawel Szulc
-  publisher: Osteoporosis International
-  date: '2022-12-26'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/gt64f2
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.3390/diagnostics13152572
-  title: Addressing Challenges of Opportunistic Computed Tomography Bone Mineral Density
-    Analysis
-  authors:
-  - Kirsten N. Bott
-  - Bryn E. Matheson
-  - Ainsley C. J. Smith
-  - Justin J. Tse
-  - Steven K. Boyd
-  - Sarah L. Manske
-  publisher: Diagnostics
-  date: '2023-08-02'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/gt64f3
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1002/jbmr.4494
-  title: Bone Microarchitecture Phenotypes Identified in Older Adults Are Associated
-    With Different Levels of Osteoporotic Fracture Risk
-  authors:
-  - Danielle E Whittier
-  - Elizabeth J Samelson
-  - Marian T Hannan
-  - Lauren A Burt
-  - David A Hanley
-  - Emmanuel Biver
-  - Pawel Szulc
-  - Elisabeth Sornay-Rendu
-  - Blandine Merle
-  - Roland Chapurlat
-  - Eric Lespessailles
-  - Andy Kin On Wong
-  - David Goltzman
-  - Sundeep Khosla
-  - Serge Ferrari
-  - Mary L Bouxsein
-  - Douglas P Kiel
-  - Steven K Boyd
-  publisher: Journal of Bone and Mineral Research
-  date: '2020-12-01'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/gn2thm
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1371/journal.pone.0273203
-  title: Internal calibration for opportunistic computed tomography muscle density
-    analysis
-  authors:
-  - Ainsley C. J. Smith
-  - Justin J. Tse
-  - Tadiwa H. Waungana
-  - Kirsten N. Bott
-  - Michael T. Kuczynski
-  - Andrew S. Michalski
-  - Steven K. Boyd
-  - Sarah L. Manske
-  publisher: PLOS ONE
-  date: '2022-10-17'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/gt64f6
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1016/j.ostima.2022.100068
-  title: A pilot study of four-year longitudinal bone changes following anterior cruciate
-    ligament reconstructive surgery using DXA and HR-pQCT
-  authors:
-  - Nikolas K. Knowles
-  - Nathan Neeteson
-  - Andres Kroker
-  - Richard E.A. Walker
-  - Steven K. Boyd
-  publisher: Osteoarthritis Imaging
-  date: '2022-06-01'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/gt64f7
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1016/j.cmpb.2022.107051
-  title: High performance multi-platform computing for large-scale image-based finite
-    element modeling of bone
-  authors:
-  - Nikolas K. Knowles
-  - Nathan Neeteson
-  - Steven K. Boyd
-  publisher: Computer Methods and Programs in Biomedicine
-  date: '2022-10-01'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/gt64f8
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1016/j.bone.2022.116517
-  title: Denosumab treatment is associated with decreased cortical porosity and increased
-    bone density and strength at the proximal humerus of ovariectomized cynomolgus
-    monkeys
-  authors:
-  - Ifaz T. Haider
-  - Andrew Sawatsky
-  - Ying Zhu
-  - Rebecca Page
-  - Paul J. Kostenuik
-  - Steven K. Boyd
-  - W. Brent Edwards
-  publisher: Bone
-  date: '2022-11-01'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/gt64f9
   plugin: sources.py
   file: sources.yaml
